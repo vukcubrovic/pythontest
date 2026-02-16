@@ -5,3 +5,4 @@ def najveci_clan(niz):
             max = broj
     return max
 print(najveci_clan([2,5,7,6,4]))
+print("Zdravo svete")
