@@ -4,3 +4,5 @@ def suma_parnih(niz):
         if broj % 2 == 0:
             suma += broj
     return suma
+niz1=[2, 4, 6, 10]
+print(suma_parnih(niz1))
