@@ -7,3 +7,4 @@ def parne_vrednosti(niz):
 
 
 print(parne_vrednosti([2, 5, 7, 6, 4]))
+print("Zdravo svete")
